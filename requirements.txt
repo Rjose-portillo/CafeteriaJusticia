@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+google-generativeai
+google-cloud-firestore
+streamlit
+pydantic-settings
+python-dotenv
+httpx
+watchdog
